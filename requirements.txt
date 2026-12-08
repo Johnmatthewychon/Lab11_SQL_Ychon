@@ -1,0 +1,2 @@
+# Activity 11 - Databases and SQL with Python
+# Uses Python built-in sqlite3 module
